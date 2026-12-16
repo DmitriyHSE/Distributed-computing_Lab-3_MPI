@@ -1,0 +1,9 @@
+{
+  "mpi_source_sha256": "e963b1d893e898228cf32b67734146f0fafd5ac32a78ba32c1c66d6fd1d12b23",
+  "pthread_source_sha256": "9fcf5964ab0d6ffd9c600168ff769c82bc93c6ee40b20cc441da5c6f13d3ab4e",
+  "gcc": "gcc (Rev6, Built by MSYS2 project) 16.2.0",
+  "mpi_build": "mpicc -O2 -Wall -Wextra nbody.c -o nbody_mpi.exe",
+  "pthread_build": "gcc -O2 pthread_source.c -o nbody_pthread.exe -pthread",
+  "logical_processors": 12,
+  "pthread_source_origin": "C:/Users/Evanshow/OneDrive/Рабочий стол/HSE University/Мои конспекты/Распределённые вычисления/30 сентября 2026/lab/N bodies task 2/nbody.c"
+}

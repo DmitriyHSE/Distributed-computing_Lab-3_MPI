@@ -1,0 +1,1 @@
+PASS: generator; MPI 1/2/4 agreement; CSV shape; partial/zero duration; two-step Euler; one body with 4 processes; collision; invalid input/time.

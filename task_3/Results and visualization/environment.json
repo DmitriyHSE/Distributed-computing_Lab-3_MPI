@@ -1,0 +1,71 @@
+{
+  "benchmark": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "options": {
+      "exe": "mpi_update/nbody_mpi.exe",
+      "pthread_exe": "mpi_update/nbody_pthread.exe",
+      "mpiexec": "mpiexec",
+      "sizes": [
+        256,
+        1024,
+        4096,
+        10000
+      ],
+      "workers": [
+        1,
+        2,
+        4,
+        8,
+        12
+      ],
+      "repeats": 3,
+      "steps": 24,
+      "results": "mpi_update/results"
+    },
+    "launcher": "C:\\Program Files\\Microsoft MPI\\Bin\\mpiexec.EXE",
+    "executable_sha256": {
+      "mpi": "c636fca58f98784bcbef3f77be22d57594129a69e10fb5bf61fc1ba82aad8ea7",
+      "pthread": "0922585b3b75e2c5d8c117f703e1eb15c46ad37cada9d1a4ff967ea3fb01884a"
+    },
+    "clock": "perf_counter; full subprocess including CSV; one warmup per configuration",
+    "note": "N=10000 was fully restarted after disk space was freed; interrupted warmups excluded. Other sizes retained from completed measurements.",
+    "restart_metadata": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+      "options": {
+        "exe": "mpi_update/nbody_mpi.exe",
+        "pthread_exe": "mpi_update/nbody_pthread.exe",
+        "mpiexec": "mpiexec",
+        "sizes": [
+          10000
+        ],
+        "workers": [
+          1,
+          2,
+          4,
+          8,
+          12
+        ],
+        "repeats": 3,
+        "steps": 24,
+        "results": "mpi_update/results_10000"
+      },
+      "launcher": "C:\\Program Files\\Microsoft MPI\\Bin\\mpiexec.EXE",
+      "executable_sha256": {
+        "mpi": "c636fca58f98784bcbef3f77be22d57594129a69e10fb5bf61fc1ba82aad8ea7",
+        "pthread": "0922585b3b75e2c5d8c117f703e1eb15c46ad37cada9d1a4ff967ea3fb01884a"
+      },
+      "clock": "perf_counter; full subprocess including CSV; one warmup per configuration"
+    }
+  },
+  "build": {
+    "mpi_source_sha256": "e963b1d893e898228cf32b67734146f0fafd5ac32a78ba32c1c66d6fd1d12b23",
+    "pthread_source_sha256": "9fcf5964ab0d6ffd9c600168ff769c82bc93c6ee40b20cc441da5c6f13d3ab4e",
+    "gcc": "gcc (Rev6, Built by MSYS2 project) 16.2.0",
+    "mpi_build": "mpicc -O2 -Wall -Wextra nbody.c -o nbody_mpi.exe",
+    "pthread_build": "gcc -O2 pthread_source.c -o nbody_pthread.exe -pthread",
+    "logical_processors": 12,
+    "pthread_source_origin": "C:/Users/Evanshow/OneDrive/Р Р°Р±РѕС‡РёР№ СЃС‚РѕР»/HSE University/РњРѕРё РєРѕРЅСЃРїРµРєС‚С‹/Р Р°СЃРїСЂРµРґРµР»С‘РЅРЅС‹Рµ РІС‹С‡РёСЃР»РµРЅРёСЏ/30 СЃРµРЅС‚СЏР±СЂСЏ 2026/lab/N bodies task 2/nbody.c"
+  }
+}

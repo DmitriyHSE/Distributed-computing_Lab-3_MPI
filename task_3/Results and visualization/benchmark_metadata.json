@@ -1,0 +1,60 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "options": {
+    "exe": "mpi_update/nbody_mpi.exe",
+    "pthread_exe": "mpi_update/nbody_pthread.exe",
+    "mpiexec": "mpiexec",
+    "sizes": [
+      256,
+      1024,
+      4096,
+      10000
+    ],
+    "workers": [
+      1,
+      2,
+      4,
+      8,
+      12
+    ],
+    "repeats": 3,
+    "steps": 24,
+    "results": "mpi_update/results"
+  },
+  "launcher": "C:\\Program Files\\Microsoft MPI\\Bin\\mpiexec.EXE",
+  "executable_sha256": {
+    "mpi": "c636fca58f98784bcbef3f77be22d57594129a69e10fb5bf61fc1ba82aad8ea7",
+    "pthread": "0922585b3b75e2c5d8c117f703e1eb15c46ad37cada9d1a4ff967ea3fb01884a"
+  },
+  "clock": "perf_counter; full subprocess including CSV; one warmup per configuration",
+  "note": "N=10000 was fully restarted after disk space was freed; interrupted warmups excluded. Other sizes retained from completed measurements.",
+  "restart_metadata": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "options": {
+      "exe": "mpi_update/nbody_mpi.exe",
+      "pthread_exe": "mpi_update/nbody_pthread.exe",
+      "mpiexec": "mpiexec",
+      "sizes": [
+        10000
+      ],
+      "workers": [
+        1,
+        2,
+        4,
+        8,
+        12
+      ],
+      "repeats": 3,
+      "steps": 24,
+      "results": "mpi_update/results_10000"
+    },
+    "launcher": "C:\\Program Files\\Microsoft MPI\\Bin\\mpiexec.EXE",
+    "executable_sha256": {
+      "mpi": "c636fca58f98784bcbef3f77be22d57594129a69e10fb5bf61fc1ba82aad8ea7",
+      "pthread": "0922585b3b75e2c5d8c117f703e1eb15c46ad37cada9d1a4ff967ea3fb01884a"
+    },
+    "clock": "perf_counter; full subprocess including CSV; one warmup per configuration"
+  }
+}
